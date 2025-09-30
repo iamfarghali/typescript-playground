@@ -1,0 +1,167 @@
+[
+  {
+    "id": "p1",
+    "name": "Apple iPhone 15 Pro",
+    "description": "6.1-inch Super Retina XDR display, A17 Pro chip, 128GB storage.",
+    "price": 999.0,
+    "category": "Electronics",
+    "brand": "Apple",
+    "stock": 25,
+    "rating": 4.8,
+    "image": "https://placehold.co/800x600/8e0/fff?text=iPhone"
+  },
+  {
+    "id": "p2",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "6.8-inch AMOLED display, Snapdragon 8 Gen 3, 256GB storage.",
+    "price": 1199.0,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "stock": 18,
+    "rating": 4.7,
+    "image": "https://placehold.co/800x600/8e0/fff?text=Samsung"
+  },
+  {
+    "id": "p3",
+    "name": "Sony WH-1000XM5",
+    "description": "Wireless noise-cancelling headphones with 30h battery life.",
+    "price": 399.99,
+    "category": "Accessories",
+    "brand": "Sony",
+    "stock": 40,
+    "rating": 4.9,
+    "image": "https://placehold.co/800x600/8e0/fff?text=Sony"
+  },
+  {
+    "id": "p4",
+    "name": "Logitech MX Master 3S",
+    "description": "Ergonomic wireless mouse with ultra-fast scrolling.",
+    "price": 99.99,
+    "category": "Accessories",
+    "brand": "Logitech",
+    "stock": 65,
+    "rating": 4.6,
+    "image": "https://placehold.co/800x600/e80/fff?text=Logitech"
+  },
+  {
+    "id": "p5",
+    "name": "Dell XPS 15 Laptop",
+    "description": "15.6-inch OLED, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+    "price": 1899.0,
+    "category": "Computers",
+    "brand": "Dell",
+    "stock": 10,
+    "rating": 4.5,
+    "image": "https://placehold.co/800x600/6af/fff?text=Dell+XPS"
+  },
+  {
+    "id": "p6",
+    "name": "Nike Air Max 270",
+    "description": "Lightweight running shoes with responsive cushioning.",
+    "price": 149.99,
+    "category": "Fashion",
+    "brand": "Nike",
+    "stock": 80,
+    "rating": 4.4,
+    "image": "https://placehold.co/800x600/e80/fff?text=Nike+Air"
+  },
+  {
+    "id": "p7",
+    "name": "Adidas Ultraboost 23",
+    "description": "Performance running shoes with energy-return cushioning.",
+    "price": 179.99,
+    "category": "Fashion",
+    "brand": "Adidas",
+    "stock": 55,
+    "rating": 4.6,
+    "image": "https://placehold.co/800x600/6af/fff?text=Adidas+23"
+  },
+  {
+    "id": "p8",
+    "name": "Levi’s 511 Slim Jeans",
+    "description": "Classic slim fit denim jeans with stretch fabric.",
+    "price": 69.99,
+    "category": "Fashion",
+    "brand": "Levi’s",
+    "stock": 120,
+    "rating": 4.3,
+    "image": "https://placehold.co/800x600/6af/fff?text=Levis+Jeans"
+  },
+  {
+    "id": "p9",
+    "name": "Instant Pot Duo 7-in-1",
+    "description": "Electric pressure cooker, slow cooker, rice cooker, steamer.",
+    "price": 129.99,
+    "category": "Home Appliances",
+    "brand": "Instant Pot",
+    "stock": 70,
+    "rating": 4.8,
+    "image": "https://placehold.co/800x600/e80/fff?text=Instant+7-in-1"
+  },
+  {
+    "id": "p10",
+    "name": "Dyson V15 Detect Vacuum",
+    "description": "Cordless vacuum cleaner with laser dust detection.",
+    "price": 699.99,
+    "category": "Home Appliances",
+    "brand": "Dyson",
+    "stock": 30,
+    "rating": 4.9,
+    "image": "https://placehold.co/800x600/0e8/fff?text=Detect+Vacuum"
+  },
+  {
+    "id": "p11",
+    "name": "Canon EOS R7 Camera",
+    "description": "Mirrorless camera with 32.5MP APS-C sensor and 4K60 video.",
+    "price": 1499.0,
+    "category": "Electronics",
+    "brand": "Canon",
+    "stock": 22,
+    "rating": 4.7,
+    "image": "https://placehold.co/800x600/6af/fff?text=Canon+Camera"
+  },
+  {
+    "id": "p12",
+    "name": "Fender Stratocaster Guitar",
+    "description": "Classic electric guitar with maple neck and single-coil pickups.",
+    "price": 1199.0,
+    "category": "Music",
+    "brand": "Fender",
+    "stock": 15,
+    "rating": 4.8,
+    "image": "https://placehold.co/800x600/0e8/fff?text=Fender+Stratocaster"
+  },
+  {
+    "id": "p13",
+    "name": "Apple Watch Series 9",
+    "description": "Fitness tracker and smartwatch with health monitoring features.",
+    "price": 399.0,
+    "category": "Wearables",
+    "brand": "Apple",
+    "stock": 60,
+    "rating": 4.7,
+    "image": "https://placehold.co/800x600/6af/fff?text=Apple+Watch"
+  },
+  {
+    "id": "p14",
+    "name": "Kindle Paperwhite",
+    "description": "Waterproof e-reader with 6.8-inch display and adjustable warm light.",
+    "price": 149.99,
+    "category": "Electronics",
+    "brand": "Amazon",
+    "stock": 95,
+    "rating": 4.6,
+    "image": "https://placehold.co/800x600/0e8/fff?text=Kindle+Paperwhite"
+  },
+  {
+    "id": "p15",
+    "name": "KitchenAid Stand Mixer",
+    "description": "Tilt-head stand mixer with 10 speeds and stainless steel bowl.",
+    "price": 499.99,
+    "category": "Home Appliances",
+    "brand": "KitchenAid",
+    "stock": 35,
+    "rating": 4.9,
+    "image": "https://placehold.co/800x600/6af/fff?text=KitchenAid"
+  }
+]
