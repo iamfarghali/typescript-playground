@@ -1,16 +1,29 @@
 import { createContext, useContext, type ReactNode } from 'react';
-import type { Cart, CartContextType, Product, ReducerAction } from '../types';
+import type {
+  CartItemProduct,
+  CartItem,
+  Cart,
+  CartContextValue,
+  CartAction,
+  Product,
+} from '../types';
 import { useLocalStorageReducer } from '../hooks/useLocalStorageReducer';
 
-function reducer(cart: Cart, action: ReducerAction): Cart {
+function reducer(cart: Cart, action: CartAction): Cart {
   switch (action.type) {
     case 'add': {
       const isAdded =
-        cart.items.filter(
-          (item) => item.product.id === action.payload.product.id
-        ).length > 0;
+        cart.items.filter((item) => item.product.id === action.payload.id)
+          .length > 0;
       if (isAdded) return cart;
-      return { ...cart, items: [action.payload, ...cart.items] };
+
+      const { id, image, name, description, price, rating }: CartItemProduct =
+        action.payload;
+      const newItem: CartItem = {
+        product: { id, name, description, price, rating, image },
+        quantity: 1,
+      };
+      return { ...cart, items: [newItem, ...cart.items] };
     }
     case 'delete': {
       const updatedItems = cart.items.filter(
@@ -36,6 +49,8 @@ function reducer(cart: Cart, action: ReducerAction): Cart {
       return { ...cart, items: updatedItems };
     }
     default: {
+      const _exhaustive: never = action;
+      console.error(_exhaustive);
       return cart;
     }
   }
@@ -44,9 +59,10 @@ function reducer(cart: Cart, action: ReducerAction): Cart {
 const initState: Cart = {
   items: [],
 };
-const CartContext = createContext<CartContextType | null>(null);
+const CartContext = createContext<CartContextValue | null>(null);
 
 type CartProviderProps = { children: ReactNode };
+
 export default function CartProvider({ children }: CartProviderProps) {
   const [cart, dispatch] = useLocalStorageReducer('cart', reducer, initState);
 
@@ -54,17 +70,7 @@ export default function CartProvider({ children }: CartProviderProps) {
   function handleAddItem(product: Product) {
     dispatch({
       type: 'add',
-      payload: {
-        product: {
-          id: product.id,
-          name: product.name,
-          description: product.description,
-          image: product.image,
-          price: product.price,
-          rating: product.rating,
-        },
-        quantity: 1,
-      },
+      payload: product,
     });
   }
   function handleDeleteItem(productId: string) {
@@ -86,7 +92,7 @@ export default function CartProvider({ children }: CartProviderProps) {
     });
   }
 
-  const value = {
+  const value: CartContextValue = {
     cart,
     onAddItem: handleAddItem,
     onDeleteItem: handleDeleteItem,
@@ -98,7 +104,7 @@ export default function CartProvider({ children }: CartProviderProps) {
 }
 
 /* eslint-disable react-refresh/only-export-components */
-export const useCart = (): CartContextType => {
+export const useCart = (): CartContextValue => {
   const context = useContext(CartContext);
   if (!context) {
     throw new Error('useCart must be used within a CartProvider');

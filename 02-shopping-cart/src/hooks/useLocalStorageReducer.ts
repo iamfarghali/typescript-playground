@@ -1,4 +1,4 @@
-import { useEffect, useReducer, type Reducer } from 'react';
+import React, { useEffect, useReducer, type Reducer } from 'react';
 
 export function useLocalStorageReducer<S, A>(
   key: string,
@@ -14,5 +14,5 @@ export function useLocalStorageReducer<S, A>(
     localStorage.setItem(key, JSON.stringify(state));
   }, [key, state]);
 
-  return [state, dispatch] as const;
+  return [state, dispatch] as [S, React.Dispatch<A>];
 }
